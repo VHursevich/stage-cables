@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="982" height="339" viewBox="0 0 982 339">
+<title>Floor routes and reel cuts</title>
+<rect width="100%" height="100%" fill="white"/>
+<g transform="translate(20,20)" font-family="monospace" font-size="14">
+<defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" stroke="#dcd7cc" fill="none"/></pattern></defs>
+<rect width="696" height="288" fill="url(#grid)" stroke="#c2bbac"/>
+<rect x="408" y="48" width="24" height="24" fill="#d2cfc8"/>
+<rect x="432" y="48" width="24" height="24" fill="#d2cfc8"/>
+<rect x="456" y="48" width="24" height="24" fill="#d2cfc8"/>
+<rect x="480" y="48" width="24" height="24" fill="#d2cfc8"/>
+<rect x="96" y="72" width="24" height="24" fill="#d2cfc8"/>
+<rect x="120" y="72" width="24" height="24" fill="#d2cfc8"/>
+<rect x="144" y="72" width="24" height="24" fill="#d2cfc8"/>
+<rect x="168" y="72" width="24" height="24" fill="#d2cfc8"/>
+<rect x="192" y="72" width="24" height="24" fill="#d2cfc8"/>
+<rect x="216" y="72" width="24" height="24" fill="#d2cfc8"/>
+<rect x="240" y="72" width="24" height="24" fill="#d2cfc8"/>
+<rect x="264" y="72" width="24" height="24" fill="#d2cfc8"/>
+<rect x="288" y="72" width="24" height="24" fill="#d2cfc8"/>
+<rect x="408" y="72" width="24" height="24" fill="#d2cfc8"/>
+<rect x="432" y="72" width="24" height="24" fill="#d2cfc8"/>
+<rect x="456" y="72" width="24" height="24" fill="#d2cfc8"/>
+<rect x="480" y="72" width="24" height="24" fill="#d2cfc8"/>
+<rect x="96" y="96" width="24" height="24" fill="#d2cfc8"/>
+<rect x="120" y="96" width="24" height="24" fill="#d2cfc8"/>
+<rect x="144" y="96" width="24" height="24" fill="#d2cfc8"/>
+<rect x="168" y="96" width="24" height="24" fill="#d2cfc8"/>
+<rect x="192" y="96" width="24" height="24" fill="#d2cfc8"/>
+<rect x="216" y="96" width="24" height="24" fill="#d2cfc8"/>
+<rect x="240" y="96" width="24" height="24" fill="#d2cfc8"/>
+<rect x="264" y="96" width="24" height="24" fill="#d2cfc8"/>
+<rect x="288" y="96" width="24" height="24" fill="#d2cfc8"/>
+<rect x="408" y="96" width="24" height="24" fill="#d2cfc8"/>
+<rect x="432" y="96" width="24" height="24" fill="#d2cfc8"/>
+<rect x="456" y="96" width="24" height="24" fill="#d2cfc8"/>
+<rect x="480" y="96" width="24" height="24" fill="#d2cfc8"/>
+<rect x="480" y="144" width="24" height="24" fill="#d2cfc8"/>
+<rect x="504" y="144" width="24" height="24" fill="#d2cfc8"/>
+<rect x="528" y="144" width="24" height="24" fill="#d2cfc8"/>
+<rect x="240" y="168" width="24" height="24" fill="#d2cfc8"/>
+<rect x="264" y="168" width="24" height="24" fill="#d2cfc8"/>
+<rect x="288" y="168" width="24" height="24" fill="#d2cfc8"/>
+<rect x="312" y="168" width="24" height="24" fill="#d2cfc8"/>
+<rect x="336" y="168" width="24" height="24" fill="#d2cfc8"/>
+<rect x="480" y="168" width="24" height="24" fill="#d2cfc8"/>
+<rect x="504" y="168" width="24" height="24" fill="#d2cfc8"/>
+<rect x="528" y="168" width="24" height="24" fill="#d2cfc8"/>
+<rect x="240" y="192" width="24" height="24" fill="#d2cfc8"/>
+<rect x="264" y="192" width="24" height="24" fill="#d2cfc8"/>
+<rect x="288" y="192" width="24" height="24" fill="#d2cfc8"/>
+<rect x="312" y="192" width="24" height="24" fill="#d2cfc8"/>
+<rect x="336" y="192" width="24" height="24" fill="#d2cfc8"/>
+<rect x="480" y="192" width="24" height="24" fill="#d2cfc8"/>
+<rect x="504" y="192" width="24" height="24" fill="#d2cfc8"/>
+<rect x="528" y="192" width="24" height="24" fill="#d2cfc8"/>
+<g fill="#165891">
+<text font-weight="bold" x="716" y="14">Reel 1   30 / 30</text>
+<text x="728" y="35">J - E   9</text>
+<polyline fill="none" stroke="#165891" stroke-width="4" stroke-linejoin="round" points="348,252 348,228 372,228 372,204 372,180 372,156 372,132 348,132 "/>
+<text x="728" y="56">I - J   14</text>
+<polyline fill="none" stroke="#165891" stroke-width="4" stroke-linejoin="round" points="612,228 588,228 564,228 540,228 516,228 492,228 468,228 444,228 420,228 396,228 372,228 348,228 348,252 "/>
+<text x="728" y="77">D - F   7</text>
+<polyline fill="none" stroke="#165891" stroke-width="4" stroke-linejoin="round" points="636,36 612,36 612,60 612,84 612,108 612,132 "/>
+</g>
+<g fill="#b34819">
+<text font-weight="bold" x="716" y="109">Reel 2   30 / 30</text>
+<text x="728" y="130">C - D   9</text>
+<polyline fill="none" stroke="#b34819" stroke-width="4" stroke-linejoin="round" points="468,36 492,36 516,36 540,36 564,36 588,36 612,36 636,36 "/>
+<text x="728" y="151">B - C   12</text>
+<polyline fill="none" stroke="#b34819" stroke-width="4" stroke-linejoin="round" points="228,36 252,36 276,36 300,36 324,36 348,36 372,36 396,36 420,36 444,36 468,36 "/>
+<text x="728" y="172">A - B   9</text>
+<polyline fill="none" stroke="#b34819" stroke-width="4" stroke-linejoin="round" points="60,36 84,36 108,36 132,36 156,36 180,36 204,36 228,36 "/>
+</g>
+<g fill="#287141">
+<text font-weight="bold" x="716" y="204">Reel 3   25 / 30</text>
+<text x="728" y="225">G - H   8</text>
+<polyline fill="none" stroke="#287141" stroke-width="4" stroke-linejoin="round" points="156,156 132,156 108,156 84,156 84,180 84,204 84,228 "/>
+<text x="728" y="246">E - G   11</text>
+<polyline fill="none" stroke="#287141" stroke-width="4" stroke-linejoin="round" points="348,132 324,132 300,132 276,132 252,132 228,132 204,132 180,132 156,132 156,156 "/>
+<text x="728" y="267">F - I   6</text>
+<polyline fill="none" stroke="#287141" stroke-width="4" stroke-linejoin="round" points="612,132 612,156 612,180 612,204 612,228 "/>
+</g>
+<circle cx="60" cy="36" r="10" fill="#28251f"/>
+<text x="60" y="41" fill="white" text-anchor="middle">A</text>
+<circle cx="228" cy="36" r="10" fill="#28251f"/>
+<text x="228" y="41" fill="white" text-anchor="middle">B</text>
+<circle cx="468" cy="36" r="10" fill="#28251f"/>
+<text x="468" y="41" fill="white" text-anchor="middle">C</text>
+<circle cx="636" cy="36" r="10" fill="#28251f"/>
+<text x="636" y="41" fill="white" text-anchor="middle">D</text>
+<circle cx="348" cy="132" r="10" fill="#28251f"/>
+<text x="348" y="137" fill="white" text-anchor="middle">E</text>
+<circle cx="612" cy="132" r="10" fill="#28251f"/>
+<text x="612" y="137" fill="white" text-anchor="middle">F</text>
+<circle cx="156" cy="156" r="10" fill="#28251f"/>
+<text x="156" y="161" fill="white" text-anchor="middle">G</text>
+<circle cx="84" cy="228" r="10" fill="#28251f"/>
+<text x="84" y="233" fill="white" text-anchor="middle">H</text>
+<circle cx="612" cy="228" r="10" fill="#28251f"/>
+<text x="612" y="233" fill="white" text-anchor="middle">I</text>
+<circle cx="348" cy="252" r="10" fill="#28251f"/>
+<text x="348" y="257" fill="white" text-anchor="middle">J</text>
+</g></svg>
